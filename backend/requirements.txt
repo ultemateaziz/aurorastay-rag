@@ -1,0 +1,9 @@
+flask
+faiss-cpu
+sentence-transformers
+langchain-community
+langchain-huggingface
+langchain-core
+langchain-text-splitters
+openai
+python-dotenv
